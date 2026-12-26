@@ -10,4 +10,17 @@
         <maven.compiler.release>21</maven.compiler.release>
         <exec.mainClass>com.mycompany.nguyenthanhtung_24800601050.NguyenThanhTung_24800601050</exec.mainClass>
     </properties>
+    
+    <dependencies>
+        <dependency>
+            <groupId>org.bouncycastle</groupId>
+            <artifactId>bcprov-jdk15on</artifactId>
+            <version>1.70</version>
+        </dependency>
+        <dependency>
+            <groupId>org.bouncycastle</groupId>
+            <artifactId>bcpkix-jdk15on</artifactId>
+            <version>1.70</version>
+        </dependency>
+    </dependencies> 
 </project>

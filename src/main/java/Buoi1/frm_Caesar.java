@@ -4,6 +4,7 @@
  */
 package Buoi1;
 
+import Buoi1.CaesarCipher;
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.FileWriter;
